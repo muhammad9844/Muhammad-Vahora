@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: #c7bfbf;
+    box-shadow: 0 0 8px #000;
+    padding: 10px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-contener {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 1.5rem;
+    color: Black;
+    font-family: cursive;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links li a {
+    font-size: 1.1rem;
+    color: black;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.btn {
+    padding: 5px 11px;
+    text-decoration: none;
+    font-weight: 800;
+    color: black;
+}
+
+.auth-btn {
+    display: flex;
+    gap: 0.8rem;
+}
+
+.login-btn {
+    background-color: rgb(15, 75, 93);
+    color: rgb(0, 255, 76);
+    border-radius: 5px;
+    border: 2px solid rgb(15, 75, 93);
+}
+
+.signup-btn {
+    border-radius: 5px;
+    border: 2px solid rgb(15, 75, 93);
+    color: rgb(15, 75, 93);
+}
+
+
+
+
+/* Hover Effects */
+
+.logo a:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}

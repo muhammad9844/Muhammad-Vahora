@@ -1,0 +1,72 @@
+.hero {
+    background-color: rgb(171, 158, 158);
+    padding: 5rem 7.5rem;
+}
+
+.hero-contener {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-contener {
+    max-width: 550px;
+}
+
+.left-contener h1 {
+    color: black;
+    font-size: 2.7rem;
+}
+
+.left-contener h1 span {
+    color: rgb(13, 0, 255);
+    font-family: cursive;
+}
+
+.left-contener h2 {
+    font-size: 1.85rem;
+    padding-bottom: 10px;
+}
+
+.left-contener h2 span {
+    color: rgb(255, 0, 0);
+}
+
+.left-contener p {
+    color: #2f2e2e;
+    line-height: 1.5;
+    padding-bottom: 15px;
+}
+
+.hero-auth-btn {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-btn {
+    padding: 8px 15px;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.work-btn {
+    border: 3px solid rgb(15, 75, 93);
+    border-radius: 8px;
+    background-color: rgb(15, 75, 93);
+    color: rgb(0, 255, 76);
+}
+
+.contact-btn {
+    border: 3px solid rgb(15, 75, 93);
+    border-radius: 8px;
+    color: rgb(15, 75, 93);
+}
+
+.right-contener img {
+    width: 420px;
+    height: 480px;
+    border-radius: 50%;
+    /* border: 5px solid rgb(138, 125, 177); */
+    border: 5px solid rgb(10, 78, 78);
+}
